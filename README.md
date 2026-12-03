@@ -1,2 +1,12 @@
 # AMIRAFITNESS
-Amira Fitness is a fitness app created with C#. NET 8 that allows users to create and customize their workout routines via our workout library, document each rep and set of each exercise along with their total training duration. It also allows user to set specific workout reminders that are tailored specifically to fit in with their available time.
+
+
+
+Amira Fitness is a fitness application developed using C# and .NET 8. It allows users to create and customize workout routines using the built-in workout library, record the repetitions and sets completed for each exercise, and track their total workout duration.
+
+
+
+The application also allows users to set personalized workout reminders based on their available time, helping them stay consistent with their fitness routines.
+
+
+
